@@ -1,0 +1,14 @@
+C:\Users\kerry\OneDrive\Desktop\Luis Fernando\ConsolaProyecto\bin\Debug\net8.0\ConsolaProyecto.exe
+C:\Users\kerry\OneDrive\Desktop\Luis Fernando\ConsolaProyecto\bin\Debug\net8.0\ConsolaProyecto.deps.json
+C:\Users\kerry\OneDrive\Desktop\Luis Fernando\ConsolaProyecto\bin\Debug\net8.0\ConsolaProyecto.runtimeconfig.json
+C:\Users\kerry\OneDrive\Desktop\Luis Fernando\ConsolaProyecto\bin\Debug\net8.0\ConsolaProyecto.dll
+C:\Users\kerry\OneDrive\Desktop\Luis Fernando\ConsolaProyecto\bin\Debug\net8.0\ConsolaProyecto.pdb
+C:\Users\kerry\OneDrive\Desktop\Luis Fernando\ConsolaProyecto\obj\Debug\net8.0\ConsolaProyecto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kerry\OneDrive\Desktop\Luis Fernando\ConsolaProyecto\obj\Debug\net8.0\ConsolaProyecto.AssemblyInfoInputs.cache
+C:\Users\kerry\OneDrive\Desktop\Luis Fernando\ConsolaProyecto\obj\Debug\net8.0\ConsolaProyecto.AssemblyInfo.cs
+C:\Users\kerry\OneDrive\Desktop\Luis Fernando\ConsolaProyecto\obj\Debug\net8.0\ConsolaProyecto.csproj.CoreCompileInputs.cache
+C:\Users\kerry\OneDrive\Desktop\Luis Fernando\ConsolaProyecto\obj\Debug\net8.0\ConsolaProyecto.dll
+C:\Users\kerry\OneDrive\Desktop\Luis Fernando\ConsolaProyecto\obj\Debug\net8.0\refint\ConsolaProyecto.dll
+C:\Users\kerry\OneDrive\Desktop\Luis Fernando\ConsolaProyecto\obj\Debug\net8.0\ConsolaProyecto.pdb
+C:\Users\kerry\OneDrive\Desktop\Luis Fernando\ConsolaProyecto\obj\Debug\net8.0\ConsolaProyecto.genruntimeconfig.cache
+C:\Users\kerry\OneDrive\Desktop\Luis Fernando\ConsolaProyecto\obj\Debug\net8.0\ref\ConsolaProyecto.dll
